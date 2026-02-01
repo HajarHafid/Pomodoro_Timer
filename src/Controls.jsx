@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-
+import "./controls.css"
 export default function Controls({ time, setTime, isRunning, setIsRunning }) {
 
   useEffect(() => {
@@ -21,11 +21,13 @@ export default function Controls({ time, setTime, isRunning, setIsRunning }) {
     setTime(25 * 60);
   };
 
+
+
   return (
     <div>
-      <button style={{color:"navy"}} onClick={start}>Start</button>
-      <button style={{ marginLeft: "15px" ,color:"navy"}} onClick={pause}>Pause</button>
-      <button style={{ marginLeft: "15px" ,color:"navy"}}  onClick={reset}>Reset</button>
+      <button className="buttonStyle" style={{ marginLeft: "0" }} onClick={start}>Start</button>
+      <button className="buttonStyle" onClick={pause}>Pause</button>
+      <button className="buttonStyle" onClick={reset}>Reset</button>
     </div>
   );
 }
